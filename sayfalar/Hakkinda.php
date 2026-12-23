@@ -7,7 +7,7 @@
 
       <p>Amacımız, önceki yıllara ait sınav, özet ve ders materyallerini kolay erişilebilir hale getirerek öğrenciler arasında <strong>eşler arası öğrenmeyi</strong> kolaylaştırmaktır. Platform, akademik dürüstlük ilkelerine uygun olarak düzenlenmiştir.</p>
 
-      <p>UniPaylaşım, ders veya öğretim üyesine göre yetkili notları bulmayı, yükleyen öğrencilerin doğruluğunu profil üzerinden teyit etmeyi ve PDF, Word veya görsel formatlarında dosyaları indirmeyi sağlar.</p>
+      <p>UniPaylaşım, ders veya öğretim üyesine göre yetkili notları bulmayı, yükleyen öğrencilerin doğruluğunu profil üzerinden teyit etmeyi ve PDF veya Word formatlarında dosyaları indirmeyi sağlar.</p>
 
       <p>Gizlilik öncelikli ilkelerle oluşturulan UniPaylaşım, öğrencilerin en çok ihtiyaç duyduğu anlarda — sınav öncesinde, grup çalışmalarında veya staj hazırlıklarında — güvenilir kaynaklara erişim imkanı sunar.</p>
 
@@ -29,7 +29,7 @@
     </div>
     <div class="card">
       <h3>📄 Çoklu Format Desteği</h3>
-      <p>PDF, Word ve Görsel formatlarında yükleme ve indirme desteği.</p>
+      <p>PDF ve Word formatlarında yükleme ve indirme desteği.</p>
     </div>
     <div class="card">
       <h3>👥 Öğrenci Topluluğu</h3>

@@ -18,11 +18,20 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['not_yukle'])) {
     $aciklama     = htmlspecialchars($_POST['aciklama']);
     $kullanici_id = $_SESSION['user_id'];
 
-    if (empty($ders_adi) || empty($hoca_adi) || empty($bolum) || empty($donem) || $sinif === 0 || empty($_FILES['dosya']['name'])) {
+        if (empty($ders_adi) || empty($hoca_adi) || empty($bolum) || empty($donem) || $sinif === 0 || empty($_FILES['dosya']['name'])) {
         echo "<script>alert('Lütfen tüm zorunlu alanları doldurun!'); window.history.back();</script>";
         exit;
     }
 
+    $izin_verilen_uzantilar = ['pdf', 'doc', 'docx'];
+    $dosya_uzantisi = strtolower(pathinfo($_FILES['dosya']['name'], PATHINFO_EXTENSION));
+
+    if (!in_array($dosya_uzantisi, $izin_verilen_uzantilar)) {
+        echo "<script>alert('Sadece PDF ve Word dosyaları yüklenebilir!'); window.history.back();</script>";
+        exit;
+    }
+
+    $dosya_adi   = time() . "_" . basename($_FILES["dosya"]["name"]);
     $dosya_adi   = time() . "_" . basename($_FILES["dosya"]["name"]);
     $hedef_dizin = "yuklemeler/";
     $hedef_dosya = $hedef_dizin . $dosya_adi;
